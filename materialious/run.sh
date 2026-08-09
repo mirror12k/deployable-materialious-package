@@ -22,6 +22,6 @@ cat "$MATERIALIOUS_DATA/docker-compose.yml"
 cd "$MATERIALIOUS_DATA"
 
 echo "[i] pulling images"
-docker-compose pull
+docker compose pull
 echo "[i] starting materialious docker..."
-docker-compose up
+docker compose up
